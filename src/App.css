@@ -1,0 +1,28 @@
+.container {
+  text-align: center;
+  margin-top: 40px;
+}
+
+table {
+  border-collapse: collapse;
+  margin: auto;
+  width: 80%;
+}
+
+th, td {
+  border: 2px white;
+  padding: 10px;
+}
+
+th {
+  background-color: rgb(117, 70, 174);
+  color: white;
+}
+
+td {
+  background-color: rgb(33, 17, 127);
+}
+
+tr:hover {
+  background-color: #ddd;
+}
